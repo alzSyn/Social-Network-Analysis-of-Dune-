@@ -1,0 +1,141 @@
+Source,Target,Weight
+Alia,Chani,9
+Alia,Gurney,3
+Alia,Irulan,1
+Alia,Jamis,1
+Alia,Jessica,11
+Alia,Mohiam,7
+Alia,Paul,10
+Alia,Rabban,2
+Alia,Shaddam IV,1
+Alia,Stilgar,4
+Baron Harkonnen,Chani,16
+Baron Harkonnen,Feyd-Rautha,26
+Baron Harkonnen,Gurney,12
+Baron Harkonnen,Irulan,12
+Baron Harkonnen,Jamis,3
+Baron Harkonnen,Jessica,9
+Baron Harkonnen,Lanville,7
+Baron Harkonnen,Leto,4
+Baron Harkonnen,Liet-Kynes,2
+Baron Harkonnen,Margot Fenring,11
+Baron Harkonnen,Mohiam,9
+Baron Harkonnen,Paul,22
+Baron Harkonnen,Rabban,22
+Baron Harkonnen,Shaddam IV,14
+Baron Harkonnen,Shishakli,3
+Baron Harkonnen,Stilgar,12
+Chani,Duncan,2
+Chani,Feyd-Rautha,19
+Chani,Gurney,36
+Chani,Irulan,17
+Chani,Jamis,20
+Chani,Jessica,55
+Chani,Leto,5
+Chani,Liet-Kynes,1
+Chani,Mohiam,27
+Chani,Paul,89
+Chani,Rabban,19
+Chani,Ramallo,5
+Chani,Shaddam IV,20
+Chani,Shishakli,31
+Chani,Stilgar,68
+Duncan,Gurney,4
+Duncan,Jamis,2
+Duncan,Jessica,12
+Duncan,Liet-Kynes,11
+Duncan,Paul,14
+Duncan,Rabban,1
+Duncan,Shaddam IV,8
+Duncan,Shishakli,1
+Duncan,Stilgar,2
+Feyd-Rautha,Gurney,17
+Feyd-Rautha,Irulan,18
+Feyd-Rautha,Jamis,2
+Feyd-Rautha,Jessica,9
+Feyd-Rautha,Lanville,7
+Feyd-Rautha,Leto,4
+Feyd-Rautha,Margot Fenring,12
+Feyd-Rautha,Mohiam,17
+Feyd-Rautha,Paul,22
+Feyd-Rautha,Rabban,15
+Feyd-Rautha,Shaddam IV,18
+Feyd-Rautha,Shishakli,4
+Feyd-Rautha,Stilgar,14
+Gurney,Irulan,15
+Gurney,Jamis,2
+Gurney,Jessica,22
+Gurney,Leto,2
+Gurney,Liet-Kynes,2
+Gurney,Margot Fenring,1
+Gurney,Mohiam,16
+Gurney,Paul,40
+Gurney,Rabban,13
+Gurney,Shaddam IV,16
+Gurney,Shishakli,8
+Gurney,Stilgar,25
+Irulan,Jamis,2
+Irulan,Jessica,12
+Irulan,Lanville,1
+Irulan,Leto,5
+Irulan,Margot Fenring,3
+Irulan,Mohiam,23
+Irulan,Paul,20
+Irulan,Rabban,11
+Irulan,Shaddam IV,20
+Irulan,Stilgar,13
+Jamis,Jessica,23
+Jamis,Leto,3
+Jamis,Liet-Kynes,3
+Jamis,Mohiam,1
+Jamis,Paul,25
+Jamis,Rabban,3
+Jamis,Shaddam IV,3
+Jamis,Shishakli,8
+Jamis,Stilgar,18
+Jessica,Leto,4
+Jessica,Liet-Kynes,15
+Jessica,Mohiam,26
+Jessica,Paul,78
+Jessica,Rabban,12
+Jessica,Ramallo,5
+Jessica,Shaddam IV,21
+Jessica,Shishakli,14
+Jessica,Stilgar,49
+Lanville,Leto,2
+Lanville,Margot Fenring,6
+Lanville,Mohiam,1
+Lanville,Paul,1
+Leto,Margot Fenring,1
+Leto,Mohiam,3
+Leto,Paul,6
+Leto,Rabban,2
+Leto,Shaddam IV,5
+Leto,Shishakli,2
+Leto,Stilgar,4
+Liet-Kynes,Paul,15
+Liet-Kynes,Rabban,1
+Liet-Kynes,Shaddam IV,9
+Liet-Kynes,Stilgar,2
+Margot Fenring,Mohiam,3
+Margot Fenring,Rabban,4
+Margot Fenring,Shaddam IV,2
+Mohiam,Paul,32
+Mohiam,Rabban,9
+Mohiam,Ramallo,5
+Mohiam,Shaddam IV,17
+Mohiam,Shishakli,7
+Mohiam,Stilgar,21
+Paul,Rabban,23
+Paul,Ramallo,5
+Paul,Shaddam IV,32
+Paul,Shishakli,31
+Paul,Stilgar,73
+Rabban,Shaddam IV,15
+Rabban,Shishakli,3
+Rabban,Stilgar,14
+Ramallo,Shishakli,4
+Ramallo,Stilgar,5
+Shaddam IV,Shishakli,2
+Shaddam IV,Stilgar,17
+Shishakli,Stilgar,25

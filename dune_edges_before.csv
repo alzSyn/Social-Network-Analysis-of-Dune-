@@ -1,0 +1,122 @@
+Source,Target,Weight
+Baron Harkonnen,Chani,7
+Baron Harkonnen,Duncan,2
+Baron Harkonnen,Gurney,6
+Baron Harkonnen,Jessica,10
+Baron Harkonnen,Lanville,1
+Baron Harkonnen,Leto,11
+Baron Harkonnen,Mohiam,5
+Baron Harkonnen,Paul,14
+Baron Harkonnen,Piter,11
+Baron Harkonnen,Rabban,4
+Baron Harkonnen,Shaddam IV,5
+Baron Harkonnen,Shadout Mapes,1
+Baron Harkonnen,Thufir,3
+Baron Harkonnen,Yueh,10
+Chani,Duncan,6
+Chani,Gurney,5
+Chani,Jamis,2
+Chani,Jessica,9
+Chani,Lanville,2
+Chani,Leto,7
+Chani,Liet-Kynes,3
+Chani,Mohiam,3
+Chani,Paul,17
+Chani,Piter,5
+Chani,Rabban,3
+Chani,Shaddam IV,5
+Chani,Shadout Mapes,1
+Chani,Thufir,1
+Chani,Yueh,5
+Duncan,Gurney,17
+Duncan,Jessica,11
+Duncan,Lanville,5
+Duncan,Leto,21
+Duncan,Liet-Kynes,8
+Duncan,Paul,29
+Duncan,Piter,3
+Duncan,Rabban,2
+Duncan,Shaddam IV,11
+Duncan,Shadout Mapes,1
+Duncan,Stilgar,6
+Duncan,Thufir,7
+Duncan,Yueh,7
+Gurney,Jessica,16
+Gurney,Lanville,10
+Gurney,Leto,41
+Gurney,Liet-Kynes,14
+Gurney,Mohiam,3
+Gurney,Paul,41
+Gurney,Piter,8
+Gurney,Rabban,2
+Gurney,Shaddam IV,18
+Gurney,Shadout Mapes,4
+Gurney,Stilgar,8
+Gurney,Thufir,21
+Gurney,Yueh,7
+Jamis,Jessica,1
+Jamis,Paul,2
+Jamis,Shaddam IV,1
+Jessica,Lanville,8
+Jessica,Leto,25
+Jessica,Liet-Kynes,2
+Jessica,Mohiam,12
+Jessica,Paul,46
+Jessica,Piter,11
+Jessica,Rabban,2
+Jessica,Shaddam IV,11
+Jessica,Shadout Mapes,7
+Jessica,Stilgar,2
+Jessica,Thufir,13
+Jessica,Yueh,16
+Lanville,Leto,12
+Lanville,Paul,13
+Lanville,Piter,1
+Lanville,Shaddam IV,4
+Lanville,Shadout Mapes,1
+Lanville,Stilgar,2
+Lanville,Thufir,7
+Leto,Liet-Kynes,16
+Leto,Mohiam,3
+Leto,Paul,51
+Leto,Piter,10
+Leto,Rabban,1
+Leto,Shaddam IV,18
+Leto,Shadout Mapes,6
+Leto,Stilgar,8
+Leto,Thufir,21
+Leto,Yueh,13
+Liet-Kynes,Paul,17
+Liet-Kynes,Piter,1
+Liet-Kynes,Shaddam IV,7
+Liet-Kynes,Stilgar,2
+Liet-Kynes,Thufir,3
+Liet-Kynes,Yueh,1
+Mohiam,Paul,13
+Mohiam,Piter,4
+Mohiam,Rabban,1
+Mohiam,Shaddam IV,5
+Mohiam,Shadout Mapes,1
+Mohiam,Thufir,2
+Mohiam,Yueh,3
+Paul,Piter,14
+Paul,Rabban,4
+Paul,Shaddam IV,23
+Paul,Shadout Mapes,5
+Paul,Stilgar,8
+Paul,Thufir,20
+Paul,Yueh,16
+Piter,Rabban,3
+Piter,Shaddam IV,6
+Piter,Shadout Mapes,1
+Piter,Thufir,5
+Piter,Yueh,7
+Rabban,Shaddam IV,2
+Rabban,Yueh,2
+Shaddam IV,Stilgar,3
+Shaddam IV,Thufir,6
+Shaddam IV,Yueh,4
+Shadout Mapes,Thufir,4
+Shadout Mapes,Yueh,3
+Stilgar,Thufir,6
+Thufir,Yueh,2
